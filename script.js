@@ -525,7 +525,7 @@ document.querySelectorAll(".sign-card").forEach((card) => {
   const heading = card.querySelector("h3");
   if (!heading) return;
 
-  const name = heading.textContent.trim();
+ const name = heading.textContent.replace(/\s+/g, " ").trim();
 
   card.setAttribute("role", "button");
   card.setAttribute("tabindex", "0");
@@ -542,8 +542,12 @@ document.querySelectorAll(".sign-card").forEach((card) => {
 }
 
     title.textContent = name;
-    text.textContent = signDetails[name] ||
-      "This is a label included in the SignConnect prototype.";
+    const matchedName = Object.keys(signDetails).find(
+  key => key.toLowerCase() === name.toLowerCase()
+);
+
+text.textContent = signDetails[matchedName] ||
+  "This is a label included in the SignConnect prototype.";
 
     detail.hidden = false;
     detail.scrollIntoView({ behavior: "smooth", block: "nearest" });
