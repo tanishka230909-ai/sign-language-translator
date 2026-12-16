@@ -7,7 +7,7 @@
 // Your existing Teachable Machine model.
 // Replace this URL after training your improved model.
 const MODEL_URL =
-  "https://teachablemachine.withgoogle.com/models/QR-mvcP0_/";
+  "https://teachablemachine.withgoogle.com/models/c8UHaBP6g/";
 
 let model = null;
 let webcam = null;
