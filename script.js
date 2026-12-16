@@ -504,15 +504,22 @@ window.addEventListener("pagehide", () => {
 });
 
 console.log("SignConnect website initialised.");
-
+ 
 const signDetails = {
+  "Friend": "A label representing friendship and connection.",
+  "Good Morning": "A greeting used to wish someone a pleasant morning.",
+  "Goodbye": "A farewell greeting used when parting from someone.",
   "Hello": "A greeting used to acknowledge or welcome someone.",
-  "Yes": "An affirmative response meaning agreement or confirmation.",
+  "How Are You": "A question used to ask someone about their wellbeing.",
+  "I Am Fine": "A response used to express that everything is okay.",
   "No": "A negative response meaning disagreement or refusal.",
+  "Please": "A polite word used when making a request.",
+  "Sorry": "An expression of apology or regret.",
   "Thank You": "An expression of gratitude or appreciation.",
-  "Help": "A label representing a request for assistance.",
-  "Sorry": "An expression of apology or regret."
+  "Yes": "An affirmative response meaning agreement or confirmation."
 };
+
+
 
 document.querySelectorAll(".sign-card").forEach((card) => {
   const heading = card.querySelector("h3");
